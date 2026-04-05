@@ -38,13 +38,13 @@ CR_KERNEL=$CR_DIR/arch/arm64/boot/Image
 # Compiled dtb by dtbtool
 CR_DTB=$CR_DIR/arch/arm64/boot/dtb.img
 # Kernel Name and Version
-CR_VERSION=V1.0
-CR_NAME=HeroGraceKernel
+CR_VERSION=V8.63
+CR_NAME=RafitaChan
 # Thread count
 CR_JOBS=$(nproc --all)
 # Target Android version
-CR_ANDROID=q
-CR_PLATFORM=10
+CR_ANDROID=p
+CR_PLATFORM=9.0.0
 # Target ARCH
 CR_ARCH=arm64
 # Current Date
